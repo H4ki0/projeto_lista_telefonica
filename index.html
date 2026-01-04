@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Telefônica</title>
+    <link rel="stylesheet" type="text/css" href="./main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="images/lista1.png" alt="emoji de lista" />
+            <h1>Lista Telefônica</h1>
+        </header>
+        <form id="form-list">
+            <input id="nome" type="text" placeholder="Nome " required/>
+            <input id="numero" type="number" placeholder="Número" required/>
+            <button id="botao" type="submit" >Adicionar+</button>
+        </form>
+        <table cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Adicionados</th>
+                    <th>Número</th>
+                    <th>Verificação</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>---</td>
+                    <td>---</td>
+                    <td id="verificar">---</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                <td>
+                    Contatos Adicionados
+                </td>
+                    <td id="contact-add">---</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <script src="./main.js" ></script>
+</body>
+</html>
